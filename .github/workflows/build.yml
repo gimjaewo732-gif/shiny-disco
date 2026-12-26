@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Build
-        run: mkdir dist && cp index.html dist/
+        run: unzip -o dubbing-studio.zip index.html -d dist
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
